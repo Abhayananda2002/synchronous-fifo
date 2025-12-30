@@ -1,0 +1,149 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+!s11f vlog 2024.3_1 2024.10, Oct 17 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/home/runner
+Xdesign_sv_unit
+Z2 2design.sv|testbench.sv
+!s115 fifo_intf
+Z3 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z4 !s110 1767090820
+V<RPY][4ZOdY:R2mgElSY80
+r1
+!s85 0
+!i10b 1
+!s100 _Q^Kh7Ch>egZ[E6GfodZU0
+I<RPY][4ZOdY:R2mgElSY80
+!i103 1
+S1
+R1
+Z5 w1767090818
+8design.sv
+Fdesign.sv
+8testbench.sv
+Ftestbench.sv
+Flist.svh
+Ffifo_common.sv
+Z6 Ffifo_intf.sv
+Z7 Ffifo.v
+Ffifo_tx.sv
+Ffifo_gen.sv
+Ffifo_bfm.sv
+Ffifo_mon.sv
+Ffifo_cov.sv
+Ffifo_agent.sv
+Ffifo_scb.sv
+Ffifo_env.sv
+Z8 Ffifo_top.sv
+!i122 0
+L0 1 0
+Z9 OL;L;2024.3_1;79
+31
+Z10 !s108 1767090820.000000
+Z11 !s107 fifo_top.sv|fifo_env.sv|fifo_scb.sv|fifo_agent.sv|fifo_cov.sv|fifo_mon.sv|fifo_bfm.sv|fifo_gen.sv|fifo_tx.sv|fifo.v|fifo_intf.sv|fifo_common.sv|list.svh|testbench.sv|design.sv|
+Z12 !s90 -timescale|1ns/1ns|-mfcu|design.sv|testbench.sv|-work|qrun.out/work|-statslog|qrun.out/stats_log|-writesessionid|+qrun.out/top_dus|-csession=incr|
+!i113 0
+Z13 o-timescale 1ns/1ns -mfcu -work qrun.out/work
+Z14 tCvgOpt 0
+vfifo
+R2
+R3
+Z15 DXx4 work 14 design_sv_unit 0 22 <RPY][4ZOdY:R2mgElSY80
+R4
+Z16 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+!i10b 1
+!s100 [GRNFn4``2^VEJ0m8Kg331
+I7?@C>Z7S<9z8>5?dM6d`j3
+Z17 !s105 design_sv_unit
+S1
+R1
+R5
+8fifo.v
+R7
+!i122 0
+L0 2 72
+R9
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+Yfifo_intf
+R2
+R3
+R15
+R4
+R16
+r1
+!s85 0
+!i10b 1
+!s100 @3VLZE<DCc>@=cJGTYn2Y3
+IzE=Kj=YBY?bD61G28iGbS2
+R17
+S1
+R1
+R5
+8fifo_intf.sv
+R6
+!i122 0
+L0 2 0
+R9
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+vfifo_top
+R2
+R3
+R15
+R4
+R16
+r1
+!s85 0
+!i10b 1
+!s100 ghY<9S9nnZ[fKGIJj_JX^0
+IO`6KTz`4>b67::@LO2c>]2
+R17
+S1
+R1
+R5
+8fifo_top.sv
+R8
+!i122 0
+L0 1 58
+R9
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+Tqrun_opt
+!s11d design_sv_unit /home/runner/qrun.out/work 1 fifo_intf 1 /home/runner/qrun.out/work 
+!s110 1767090821
+VkELHFUhe>X@SVzX=C0]Q30
+04 8 4 work fifo_top fast 0
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+!s135 nogc
+o-access=rw+/. -timescale 1ns/1ns -mfcu +acc=npr -work qrun.out/work
+R14
+nqrun_opt
+OL;O;2024.3_1;79

@@ -1,0 +1,14 @@
+2
+18
+fifo_top.pif.clk_i
+fifo_top
+9
+2
+pif
+clk_i
+fifo_top.pif.rst_i
+fifo_top
+10
+2
+pif
+rst_i

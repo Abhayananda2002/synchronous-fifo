@@ -1,0 +1,15 @@
+BEGIN 3:fifo_intf:fast__2:work
+    wr_en_i :  1:fifo_top:fast:work
+    rst_i :  1:fifo_top:fast:work
+    clk_i :  1:fifo_top:fast:work
+    overflow_o :  1:fifo_top:fast:work
+    underflow_o :  1:fifo_top:fast:work
+    full_o :  1:fifo_top:fast:work
+    rd_en_i :  1:fifo_top:fast:work
+    rdata_o :  1:fifo_top:fast:work
+    empty_o :  1:fifo_top:fast:work
+    wdata_i :  1:fifo_top:fast:work
+END 
+BEGIN 3:fifo_intf:fast__1:work
+    rst_i :  1:design_sv_unit:fast:work
+END 
